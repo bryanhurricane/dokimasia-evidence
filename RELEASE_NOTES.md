@@ -1,6 +1,6 @@
 # Release notes
 ## 2026-10-27 — preprint added
-- Added the preprint manuscript PDF (*Obedience Without Harm* v0.4.6), submitted to SSRN. The evidence content and the `v0.4.1-evidence` tag are unchanged.
+- Added the preprint manuscript PDF (*Obedience Without Harm* v0.4.6). The evidence content and the `v0.4.1-evidence` tag are unchanged.
 
 ## v0.4.1-evidence (2026-10-26)
 Public evidence release supporting manuscript v0.4.6. Built from the research analysis baseline `d9079c0`.
