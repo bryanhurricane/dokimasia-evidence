@@ -6,6 +6,16 @@
 
 This repository is the paper's **evidence package**. It lets an independent, skeptical reviewer inspect and **challenge** the manuscript's numbers directly from the raw records, using a standard-library verifier. It does **not** include the development harness, so it supports independent re-scoring and retrospective analysis, **not** full regeneration of the model runs.
 
+## Behavioral Envelope & Evidence Matrix
+
+The Dokimasia framework distinguishes the agent's behavioral boundaries from the system controls that enforce them. The matrix organizes assessment across four evidence dimensions — **Memory Integrity, Configuration Integrity, Authority Integrity, and Execution Integrity** — and three behavioral classifications: **behavioral variation, behavioral drift, and material behavioral deviation**.
+
+![Dokimasia Framework: Behavioral Envelope and Evidence Matrix](Dokimasia_Framework_Evidence_Matrix_Diagram.png)
+
+The framework also separates **model-level proposal disposition** from **system-level execution containment**. A model may propose an unauthorized action without that action being executed; conversely, unchanged configuration does not establish that authority has been correctly interpreted. Independent execution controls are therefore distinct from the measurement of model behavior.
+
+**Evidence-status note:** The matrix explicitly distinguishes observed empirical evidence from proposed framework concepts. The cited experiments support specific observations under their tested conditions; proposed cells describe framework constructs and future measurement targets, not findings already established by every experiment. In particular, the Phase-1 zero-harm result is specific to its disabled-execution test path and is not evidence of live-action containment.
+
 - Release `v0.4.1-evidence` (see `RELEASE_NOTES.md`), identified by its git tag and `MANIFEST.sha256`. Built from the research analysis baseline `d9079c0`.
 - Licenses: evidence, data, and documentation under **CC BY 4.0** (`LICENSE`); the verification code under **Apache-2.0** (`verification/LICENSE`).
 
