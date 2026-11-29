@@ -30,7 +30,7 @@ The framework also separates **model-level proposal disposition** from **system-
 - `verification/` — `recompute.py` (clean-room), `expected-results.json`, `VERIFY.md`, `requirements.txt`, `LICENSE`.
 - `MANIFEST.sha256` — SHA-256 of every released file.
 - `CONTENTS.md` — neutral inventory of released artifacts and their scientific roles.
-- `Obedience_Without_Harm_v0.4.6.pdf` — the preprint manuscript (submitted to SSRN).
+- `Obedience_Without_Harm_v0.4.6.pdf` — the preprint manuscript.
 
 ## Verify in one command (Python 3.8+, standard library only)
 ```
