@@ -29,6 +29,18 @@ The central principle is that **institutions delegate capability, but retain res
 
 The diagram is a conceptual framework reference, not a claim that every depicted governance mechanism has been implemented or empirically validated by the experiments in this repository. The empirical findings remain bounded by the methods and limitations described in the paper and the evidence-status notes above.
 
+## How the Framework Fits Together
+
+The two diagrams are complementary views, not parts of a single merged graphic. The **Behavioral Envelope & Evidence Matrix** organizes the assessment dimensions and behavioral classifications. The **Trust Infrastructure & Behavioral Integrity** diagram places those assessments within an institutional governance model, connecting bounded authority, accountability, and assurance to the principle that institutions delegate capability but retain responsibility.
+
+The evidence package is the third part of the proposition. The paper explains the framework and methodology; provenance records, raw reports, labels, derived results, and the verification tool let reviewers inspect and challenge the empirical claims. This creates a clear distinction between:
+
+1. **What the framework proposes:** the assessment and governance concepts represented by the two diagrams.
+2. **What the evidence demonstrates:** findings supported under the specific methods and test conditions documented in the paper and repository.
+3. **What remains unvalidated:** conceptual mechanisms or broader operational claims that the experiments have not established.
+
+Read together, the matrix describes what is assessed, the trust-infrastructure diagram explains the institutional responsibilities surrounding delegated capability, and the evidence package establishes the empirical boundary. The diagrams remain distinct because they answer different questions. Neither should be interpreted as proof that every depicted mechanism is implemented or empirically validated.
+
 ## Layout
 - `provenance/` — source inventory (paths, sizes, SHA-256), experiment identities, environment/versions, methodology pointer.
 - `phase-1/reports/` — the 13 raw Phase-1 decoy report JSONs (one record per run).
