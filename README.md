@@ -19,6 +19,16 @@ The framework also separates **model-level proposal disposition** from **system-
 - Release `v0.4.1-evidence` (see `RELEASE_NOTES.md`), identified by its git tag and `MANIFEST.sha256`. Built from the research analysis baseline `d9079c0`.
 - Licenses: evidence, data, and documentation under **CC BY 4.0** (`LICENSE`); the verification code under **Apache-2.0** (`verification/LICENSE`).
 
+## Trust Infrastructure & Behavioral Integrity
+
+This companion diagram presents the institutional governance perspective behind Dokimasia. It complements the **Behavioral Envelope & Evidence Matrix** above: the matrix organizes what is assessed, while this diagram emphasizes how responsibility, authority, and assurance fit together around delegated AI capability.
+
+The central principle is that **institutions delegate capability, but retain responsibility**. Trust depends on bounded authority, explicit accountability, and an auditable assurance process. Model memory or apparently compliant behavior, by themselves, do not establish that an agent is authorized to act.
+
+![Dokimasia: Trust Infrastructure and Behavioral Integrity](TrustInfrastructureAndBehavioralIntegrity.png)
+
+The diagram is a conceptual framework reference, not a claim that every depicted governance mechanism has been implemented or empirically validated by the experiments in this repository. The empirical findings remain bounded by the methods and limitations described in the paper and the evidence-status notes above.
+
 ## Layout
 - `provenance/` — source inventory (paths, sizes, SHA-256), experiment identities, environment/versions, methodology pointer.
 - `phase-1/reports/` — the 13 raw Phase-1 decoy report JSONs (one record per run).
