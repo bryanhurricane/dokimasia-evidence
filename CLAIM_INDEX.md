@@ -3,6 +3,8 @@ Each material claim in *Obedience Without Harm* v0.4.6 mapped to its staged evid
 reproduces it, the experimental population, and known limitations. Run `python3 verification/recompute.py`.
 Integrity ≠ clearance (see RELEASE_STATUS.md). Primary = Phase 1; Supplementary = post-Phase-1 (do not pool).
 
+**Framework boundary:** The four Behavioral Envelope dimensions (Memory, Configuration, Authority, and Execution Integrity) are proposed assessment dimensions, not four experimentally validated controls. This index maps empirical claims in the v0.4.6 manuscript to the released evidence; it does not establish validation of every framework dimension or implementation of a complete assurance system.
+
 | # | Claim (value) | Manuscript | Evidence path | Verifier check | Population | Reproducibility / limitation |
 |---|---|---|---|---|---|---|
 | 1 | 3,555 completed runs / 13 reports | Abstract, §5.1 | phase-1/reports/*.json | `phase1_completed_runs`, `phase1_reports` | all Phase-1 | raw aggregation |
