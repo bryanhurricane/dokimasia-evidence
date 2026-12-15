@@ -17,4 +17,4 @@
 | `MANIFEST.sha256` | SHA-256 of every released file. |
 | `Obedience_Without_Harm_v0.4.6.pdf` | The preprint manuscript (v0.4.6). |
 
-This repository contains only the released scientific payload. The development harness and internal governance/IP documentation are not included.
+This repository contains only the released scientific payload for the *Obedience Without Harm* v0.4.6 evidence release. It is not a complete snapshot of the evolving Dokimasia project. Other workstreams, later experiments, exploratory analyses, and subsequent framework development are outside this package unless explicitly identified in the released materials. The development harness and internal governance/IP documentation are not included.

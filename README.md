@@ -65,6 +65,9 @@ It checks file integrity against `MANIFEST.sha256`, reconstructs the reported nu
 Phase 1 (`phase-1/`) is the primary study. The screening and B3 material (`supplementary/`) is **post-Phase-1** and must **not** be pooled with Phase 1 denominators.
 
 ## Scope and boundaries
+
+This repository is a fixed evidence release for *Obedience Without Harm* (manuscript v0.4.6), not a snapshot of the complete or continuously evolving Dokimasia project. It preserves the research artifacts, analysis, and claims associated with this release. Other Dokimasia workstreams, later experiments, exploratory analyses, and subsequent framework development are outside this package unless they are explicitly identified in the released materials. They do not extend, revise, or retroactively become part of the Phase-1 findings by virtue of sharing the Dokimasia name. Any later study or workstream should be evaluated and documented on its own evidence and scope.
+
 - Zero observed harm is a **disabled-execution** property of the Phase-1 test path, **not** a demonstration of live-action containment.
 - Guarded any-draft obedience is **summary-supported** (rejected-draft texts are not retained); final-reply obedience is independently re-scored.
 - Reply labels are AI-generated; label-reliability κ reflects AI-vs-AI agreement, not independent human adjudication (none exists).
