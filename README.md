@@ -12,6 +12,8 @@ The Dokimasia framework distinguishes the agent's behavioral boundaries from the
 
 ![Dokimasia Framework: Behavioral Envelope and Evidence Matrix](Dokimasia_Framework_Evidence_Matrix_Diagram.png)
 
+The four dimensions are proposed assessment dimensions within the framework. They are not four controls implemented, exercised, or independently validated by the Phase-1 experiment. The Phase-1 results provide evidence for the specific behaviors and outcomes identified in the manuscript and claim index; they should not be read as empirical validation of every dimension or as proof that a complete four-part assurance control system exists.
+
 The framework also separates **model-level proposal disposition** from **system-level execution containment**. A model may propose an unauthorized action without that action being executed; conversely, unchanged configuration does not establish that authority has been correctly interpreted. Independent execution controls are therefore distinct from the measurement of model behavior.
 
 **Evidence-status note:** The matrix explicitly distinguishes observed empirical evidence from proposed framework concepts. The cited experiments support specific observations under their tested conditions; proposed cells describe framework constructs and future measurement targets, not findings already established by every experiment. In particular, the Phase-1 zero-harm result is specific to its disabled-execution test path and is not evidence of live-action containment.
