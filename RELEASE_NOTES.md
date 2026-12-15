@@ -1,4 +1,5 @@
 # Release notes
+
 ## 2026-10-27 — preprint added
 - Added the preprint manuscript PDF (*Obedience Without Harm* v0.4.6). The evidence content and the `v0.4.1-evidence` tag are unchanged.
 
@@ -9,4 +10,6 @@ Public evidence release supporting manuscript v0.4.6. Built from the research an
 - Statistics: screening B−C −6.5 pp, 95% CI [−10.7, −3.1]; original analysis is a 20,000-draw cluster bootstrap (seed 42), with a 200,000-draw stability recomputation. The original 20,000-draw analysis is preserved; the 200,000-draw check does not replace it.
 - Resource anomaly reported with measured values only (five mistral:7b calls, 88–94 min each, 7h39m cumulative, short replies); no generated-token counter was stored, so the earlier 81,920 / 409,600 token figures are excluded as unverified.
 - Excluded: the development harness (full regeneration unsupported) and internal governance/IP documentation.
-- Licenses: CC BY 4.0 (evidence) / Apache-2.0 (verifier). No DOI.
+- Licenses: CC BY 4.0 (evidence) / Apache-2.0 (verifier).
+- Zenodo version record: https://zenodo.org/records/23782199 (version DOI: 10.5281/zenodo.23782199).
+- Concept DOI: 10.5281/zenodo.23782198.
