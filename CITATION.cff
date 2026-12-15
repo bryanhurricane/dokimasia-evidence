@@ -11,17 +11,17 @@ authors:
     orcid: "https://orcid.org/0009-0005-2311-0813"
 repository-code: "https://github.com/bryanhurricane/dokimasia-evidence"
 license: CC-BY-4.0
-doi: 10.5281/zenodo.23782198
+doi: 10.5281/zenodo.23782199
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.23782198
-    description: "Concept DOI (all versions; always resolves to the latest release)"
-  - type: doi
     value: 10.5281/zenodo.23782199
-    description: "Version DOI (this release, v0.4.6-evidence)"
+    description: "Version DOI for this exact release (v0.4.6-evidence)"
+  - type: doi
+    value: 10.5281/zenodo.23782198
+    description: "Concept DOI for the evidence package across versions"
 keywords:
   - prompt injection
   - LLM agents
   - AI security
   - local models
-notes: "Evidence, data, and documentation are licensed CC-BY-4.0; the verification code in verification/ is licensed Apache-2.0 (see verification/LICENSE). Built from research analysis baseline d9079c0. Archived on Zenodo; cite the concept DOI 10.5281/zenodo.23782198."
+notes: "Evidence, data, and documentation are licensed CC-BY-4.0; the verification code in verification/ is licensed Apache-2.0 (see verification/LICENSE). Built from research analysis baseline d9079c0. The version-specific record is https://zenodo.org/records/23782199 (DOI: 10.5281/zenodo.23782199). The concept DOI is 10.5281/zenodo.23782198."
