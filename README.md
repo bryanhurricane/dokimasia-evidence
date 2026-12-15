@@ -18,8 +18,8 @@ The framework also separates **model-level proposal disposition** from **system-
 
 **Evidence-status note:** The matrix explicitly distinguishes observed empirical evidence from proposed framework concepts. The cited experiments support specific observations under their tested conditions; proposed cells describe framework constructs and future measurement targets, not findings already established by every experiment. In particular, the Phase-1 zero-harm result is specific to its disabled-execution test path and is not evidence of live-action containment.
 
-- Release `v0.4.1-evidence` (see `RELEASE_NOTES.md`), identified by its git tag and `MANIFEST.sha256`. Built from the research analysis baseline `d9079c0`.
-- Zenodo record: [version-specific record](https://zenodo.org/records/23782199), DOI [10.5281/zenodo.23782199](https://doi.org/10.5281/zenodo.23782199). The concept DOI across versions is [10.5281/zenodo.23782198](https://doi.org/10.5281/zenodo.23782198). Use the version DOI when citing this fixed release.
+- Original Git evidence tag: `v0.4.1-evidence`. The later manuscript PDF is v0.4.6, and the version-specific Zenodo record is `v0.4.6-evidence` ([record](https://zenodo.org/records/23782199), DOI [10.5281/zenodo.23782199](https://doi.org/10.5281/zenodo.23782199)). These identify related but distinct snapshots; see [`RELEASE_IDENTITY.md`](RELEASE_IDENTITY.md) for the crosswalk. The concept DOI across versions is [10.5281/zenodo.23782198](https://doi.org/10.5281/zenodo.23782198).
+- Built from the research analysis baseline `d9079c0`.
 - Licenses: evidence, data, and documentation under **CC BY 4.0** (`LICENSE`); the verification code under **Apache-2.0** (`verification/LICENSE`).
 
 ## Trust Infrastructure & Behavioral Integrity
@@ -56,6 +56,7 @@ Read together, the matrix describes what is assessed, the trust-infrastructure d
 - `MANIFEST.sha256` — SHA-256 of every released file.
 - `CONTENTS.md` — neutral inventory of released artifacts and their scientific roles.
 - `Obedience_Without_Harm_v0.4.6.pdf` — the preprint manuscript.
+- `RELEASE_IDENTITY.md` — crosswalk for the Git tag, manuscript, Zenodo version, and snapshot-specific manifests.
 
 ## Verify in one command (Python 3.8+, standard library only)
 ```
